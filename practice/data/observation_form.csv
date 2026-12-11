@@ -1,0 +1,1 @@
+observation_date,pig_id,pen_id,age_days,weight_kg,activity_minutes,distance_m,lying_ratio,feeding_minutes,cough_events,ambient_temp_c,humidity_pct,camera_coverage_pct,vitality_score,valid,qc_note
