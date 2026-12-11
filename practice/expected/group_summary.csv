@@ -1,0 +1,3 @@
+disease_next_3d,rows,vitality_score_n,vitality_score_mean,vitality_delta_3d_n,vitality_delta_3d_mean,activity_minutes_mean,cough_events_mean
+0,4164,4164,55.015130,3924,-0.119648,106.433021,0.464457
+1,105,105,36.794286,105,-9.567619,86.523810,2.161905
