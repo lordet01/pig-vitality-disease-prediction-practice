@@ -27,3 +27,8 @@ Thumbs.db
 # Local / secrets
 .env
 .env.*
+
+# JNU local outputs
+work_outputs/
+.venv/
+__pycache__/
